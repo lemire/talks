@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dg" data-dg="hist" viewBox="0 0 1400 600" font-family="Helvetica, Arial, sans-serif">
+<style>
+.bespoke-marp-active .a { animation: dgIn .55s ease-out both; }
+.bespoke-marp-active .pop { animation: dgPop .45s cubic-bezier(.3,1.6,.6,1) both; transform-box: fill-box; transform-origin: center; }
+.bespoke-marp-active .mv { animation: dgMove 1.5s ease-in-out both; }
+.bespoke-marp-active .out { animation: dgOut .5s ease-in both; }
+@keyframes dgIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes dgPop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: none; } }
+@keyframes dgMove { 0% { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 0px)); } 25%, 55% { opacity: 1; transform: translate(var(--dx, 0px), var(--dy, 0px)); } 100% { opacity: 1; transform: none; } }
+@keyframes dgOut { from { opacity: 1; } to { opacity: 0; } }
+</style>
+<defs><marker id="hist-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8985"/></marker></defs>
+<line x1="60" y1="300" x2="1350" y2="300" stroke="#0b0b0b" stroke-width="4" marker-end="url(#hist-arrow)"/>
+<line x1="90.0" y1="292" x2="90.0" y2="308" stroke="#0b0b0b" stroke-width="3"/>
+<text x="90.0" y="336" font-size="22" fill="#8a8985" text-anchor="middle" font-weight="bold" >2017</text>
+<line x1="267.1428571428571" y1="292" x2="267.1428571428571" y2="308" stroke="#0b0b0b" stroke-width="3"/>
+<text x="267.1428571428571" y="336" font-size="22" fill="#8a8985" text-anchor="middle" font-weight="bold" >2018</text>
+<line x1="444.2857142857143" y1="292" x2="444.2857142857143" y2="308" stroke="#0b0b0b" stroke-width="3"/>
+<text x="444.2857142857143" y="336" font-size="22" fill="#8a8985" text-anchor="middle" font-weight="bold" >2019</text>
+<line x1="621.4285714285714" y1="292" x2="621.4285714285714" y2="308" stroke="#0b0b0b" stroke-width="3"/>
+<text x="621.4285714285714" y="336" font-size="22" fill="#8a8985" text-anchor="middle" font-weight="bold" >2020</text>
+<line x1="798.5714285714286" y1="292" x2="798.5714285714286" y2="308" stroke="#0b0b0b" stroke-width="3"/>
+<text x="798.5714285714286" y="336" font-size="22" fill="#8a8985" text-anchor="middle" font-weight="bold" >2021</text>
+<line x1="975.7142857142858" y1="292" x2="975.7142857142858" y2="308" stroke="#0b0b0b" stroke-width="3"/>
+<text x="975.7142857142858" y="336" font-size="22" fill="#8a8985" text-anchor="middle" font-weight="bold" >2022</text>
+<line x1="1152.857142857143" y1="292" x2="1152.857142857143" y2="308" stroke="#0b0b0b" stroke-width="3"/>
+<text x="1152.857142857143" y="336" font-size="22" fill="#8a8985" text-anchor="middle" font-weight="bold" >2023</text>
+<g class="pop" style="animation-delay:0.40s;">
+<circle cx="143.1" cy="300" r="11" fill="#2a78d6" stroke="white" stroke-width="3"/>
+</g>
+<g class="a" style="animation-delay:0.55s;">
+<line x1="143.1428571428491" y1="286" x2="143.1428571428491" y2="198" stroke="#2a78d6" stroke-width="3"/>
+<text x="143.1428571428491" y="162" font-size="24" fill="#2a78d6" text-anchor="middle" font-weight="bold" >Muła &amp; Lemire</text>
+<text x="143.1428571428491" y="190" font-size="21" fill="#0b0b0b" text-anchor="middle" >AVX2 decoding</text>
+</g>
+<g class="pop" style="animation-delay:1.15s;">
+<circle cx="284.9" cy="300" r="11" fill="#4a3aa7" stroke="white" stroke-width="3"/>
+</g>
+<g class="a" style="animation-delay:1.30s;">
+<line x1="284.85714285712675" y1="350" x2="284.85714285712675" y2="380" stroke="#4a3aa7" stroke-width="3"/>
+<text x="284.85714285712675" y="410" font-size="24" fill="#4a3aa7" text-anchor="middle" font-weight="bold" >PHP</text>
+<text x="284.85714285712675" y="438" font-size="21" fill="#0b0b0b" text-anchor="middle" >SSSE3, AVX2</text>
+</g>
+<g class="pop" style="animation-delay:1.90s;">
+<circle cx="355.7" cy="300" r="11" fill="#008300" stroke="white" stroke-width="3"/>
+</g>
+<g class="a" style="animation-delay:2.05s;">
+<line x1="355.7142857142857" y1="286" x2="355.7142857142857" y2="118" stroke="#008300" stroke-width="3"/>
+<text x="355.7142857142857" y="82" font-size="24" fill="#008300" text-anchor="middle" font-weight="bold" >Java</text>
+<text x="355.7142857142857" y="110" font-size="21" fill="#0b0b0b" text-anchor="middle" >AVX-512 encoding</text>
+</g>
+<g class="pop" style="animation-delay:2.65s;">
+<circle cx="532.9" cy="300" r="11" fill="#4a3aa7" stroke="white" stroke-width="3"/>
+</g>
+<g class="a" style="animation-delay:2.80s;">
+<line x1="532.8571428571429" y1="350" x2="532.8571428571429" y2="460" stroke="#4a3aa7" stroke-width="3"/>
+<text x="532.8571428571429" y="490" font-size="24" fill="#4a3aa7" text-anchor="middle" font-weight="bold" >PHP</text>
+<text x="532.8571428571429" y="518" font-size="21" fill="#0b0b0b" text-anchor="middle" >ARM NEON</text>
+</g>
+<g class="pop" style="animation-delay:3.40s;">
+<circle cx="639.1" cy="300" r="11" fill="#2a78d6" stroke="white" stroke-width="3"/>
+</g>
+<g class="a" style="animation-delay:3.55s;">
+<line x1="639.142857142841" y1="286" x2="639.142857142841" y2="198" stroke="#2a78d6" stroke-width="3"/>
+<text x="639.142857142841" y="162" font-size="24" fill="#2a78d6" text-anchor="middle" font-weight="bold" >Muła &amp; Lemire</text>
+<text x="639.142857142841" y="190" font-size="21" fill="#0b0b0b" text-anchor="middle" >AVX-512: ~memcpy speed</text>
+</g>
+<g class="pop" style="animation-delay:4.15s;">
+<circle cx="772.0" cy="300" r="11" fill="#008300" stroke="white" stroke-width="3"/>
+</g>
+<g class="a" style="animation-delay:4.30s;">
+<line x1="771.999999999984" y1="350" x2="771.999999999984" y2="380" stroke="#008300" stroke-width="3"/>
+<text x="771.999999999984" y="410" font-size="24" fill="#008300" text-anchor="middle" font-weight="bold" >Java</text>
+<text x="771.999999999984" y="438" font-size="21" fill="#0b0b0b" text-anchor="middle" >POWER, ARM decoding</text>
+</g>
+<g class="pop" style="animation-delay:4.90s;">
+<circle cx="887.1" cy="300" r="11" fill="#008300" stroke="white" stroke-width="3"/>
+</g>
+<g class="a" style="animation-delay:5.05s;">
+<line x1="887.1428571428572" y1="286" x2="887.1428571428572" y2="118" stroke="#008300" stroke-width="3"/>
+<text x="887.1428571428572" y="82" font-size="24" fill="#008300" text-anchor="middle" font-weight="bold" >Java</text>
+<text x="887.1428571428572" y="110" font-size="21" fill="#0b0b0b" text-anchor="middle" >AVX-512 decoding</text>
+</g>
+<g class="pop" style="animation-delay:5.65s;">
+<circle cx="1170.6" cy="300" r="11" fill="#4a3aa7" stroke="white" stroke-width="3"/>
+</g>
+<g class="a" style="animation-delay:5.80s;">
+<line x1="1170.5714285714125" y1="350" x2="1170.5714285714125" y2="460" stroke="#4a3aa7" stroke-width="3"/>
+<text x="1170.5714285714125" y="490" font-size="24" fill="#4a3aa7" text-anchor="middle" font-weight="bold" >PHP</text>
+<text x="1170.5714285714125" y="518" font-size="21" fill="#0b0b0b" text-anchor="middle" >AVX-512 VBMI</text>
+</g>
+<g class="a" style="animation-delay:6.70s;">
+<circle cx="90" cy="575" r="9" fill="#2a78d6"/>
+<text x="108" y="583" font-size="21" fill="#0b0b0b" text-anchor="start" >papers</text>
+<circle cx="228" cy="575" r="9" fill="#4a3aa7"/>
+<text x="246" y="583" font-size="21" fill="#0b0b0b" text-anchor="start" >PHP</text>
+<circle cx="327" cy="575" r="9" fill="#008300"/>
+<text x="345" y="583" font-size="21" fill="#0b0b0b" text-anchor="start" >Java (OpenJDK)</text>
+</g>
+</svg>

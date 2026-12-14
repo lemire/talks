@@ -42,7 +42,7 @@ for file in "${files[@]}"; do
   out_html="$(basename "$file" .md).html"
   out_pdf="$(basename "$file" .md).pdf"
   marp --html --allow-local-files "$file" -o "$dstdir/$out_html"
-  marp --pdf --allow-local-files "$file" -o "$dstdir/$out_pdf"
+  marp --html --pdf --allow-local-files "$file" -o "$dstdir/$out_pdf"
 
   # Check if HTML file was generated and report its size
   htmlpath="$dstdir/$out_html"
