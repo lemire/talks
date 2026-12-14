@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dg" data-dg="deploy" viewBox="0 0 1300 560" font-family="Helvetica, Arial, sans-serif">
+<style>
+.bespoke-marp-active .a { animation: dgIn .55s ease-out both; }
+.bespoke-marp-active .pop { animation: dgPop .45s cubic-bezier(.3,1.6,.6,1) both; transform-box: fill-box; transform-origin: center; }
+.bespoke-marp-active .mv { animation: dgMove 1.5s ease-in-out both; }
+.bespoke-marp-active .out { animation: dgOut .5s ease-in both; }
+@keyframes dgIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes dgPop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: none; } }
+@keyframes dgMove { 0% { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 0px)); } 25%, 55% { opacity: 1; transform: translate(var(--dx, 0px), var(--dy, 0px)); } 100% { opacity: 1; transform: none; } }
+@keyframes dgOut { from { opacity: 1; } to { opacity: 0; } }
+</style>
+<defs><marker id="deploy-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8985"/></marker></defs>
+<rect x="40" y="175" width="300" height="150" rx="16" fill="#2a78d6" />
+<text x="190.0" y="237" font-size="36" fill="white" text-anchor="middle" font-weight="bold" >simdutf</text>
+<text x="190.0" y="275" font-size="20" fill="white" text-anchor="middle" >base64_to_binary_safe</text>
+<path d="M340,250.0 C410,250.0 400,75.0 464,75.0" stroke="#8a8985" stroke-width="3" fill="none" marker-end="url(#deploy-arrow)"/>
+<rect x="470" y="27.0" width="310" height="96" rx="12" fill="#f3f3f1" stroke="#2a78d6" stroke-width="4" />
+<text x="625.0" y="69.0" font-size="26" fill="#2a78d6" text-anchor="middle" font-weight="bold" >V8</text>
+<text x="625.0" y="99.0" font-size="18" fill="#8a8985" text-anchor="middle" >JavaScript engine</text>
+<line x1="780" y1="75.0" x2="822" y2="75.0" stroke="#8a8985" stroke-width="3" marker-end="url(#deploy-arrow)"/>
+<text x="830" y="83.0" font-size="21" fill="#0b0b0b" text-anchor="start" >Chrome, Edge, Brave, Opera, Electron, Deno</text>
+<path d="M340,250.0 C410,250.0 400,195.0 464,195.0" stroke="#8a8985" stroke-width="3" fill="none" marker-end="url(#deploy-arrow)"/>
+<rect x="470" y="147.0" width="310" height="96" rx="12" fill="#f3f3f1" stroke="#4a3aa7" stroke-width="4" />
+<text x="625.0" y="189.0" font-size="26" fill="#4a3aa7" text-anchor="middle" font-weight="bold" >JavaScriptCore</text>
+<text x="625.0" y="219.0" font-size="18" fill="#8a8985" text-anchor="middle" >WebKit</text>
+<line x1="780" y1="195.0" x2="822" y2="195.0" stroke="#8a8985" stroke-width="3" marker-end="url(#deploy-arrow)"/>
+<text x="830" y="203.0" font-size="21" fill="#0b0b0b" text-anchor="start" >Safari, Bun</text>
+<path d="M340,250.0 C410,250.0 400,315.0 464,315.0" stroke="#8a8985" stroke-width="3" fill="none" marker-end="url(#deploy-arrow)"/>
+<rect x="470" y="267.0" width="310" height="96" rx="12" fill="#f3f3f1" stroke="#008300" stroke-width="4" />
+<text x="625.0" y="309.0" font-size="26" fill="#008300" text-anchor="middle" font-weight="bold" >Node.js 25+</text>
+<text x="625.0" y="339.0" font-size="18" fill="#8a8985" text-anchor="middle" >Buffer.from, fromBase64</text>
+<line x1="780" y1="315.0" x2="822" y2="315.0" stroke="#8a8985" stroke-width="3" marker-end="url(#deploy-arrow)"/>
+<text x="830" y="323.0" font-size="21" fill="#0b0b0b" text-anchor="start" >10× faster than Node.js 19</text>
+<path d="M340,250.0 C410,250.0 400,435.0 464,435.0" stroke="#8a8985" stroke-width="3" fill="none" marker-end="url(#deploy-arrow)" stroke-dasharray="8,6"/>
+<rect x="470" y="387.0" width="310" height="96" rx="12" fill="#f3f3f1" stroke="#eb6834" stroke-width="4" />
+<text x="625.0" y="429.0" font-size="26" fill="#eb6834" text-anchor="middle" font-weight="bold" >PHP (PR #25476)</text>
+<text x="625.0" y="459.0" font-size="18" fill="#8a8985" text-anchor="middle" >base64_decode, C port</text>
+<line x1="780" y1="435.0" x2="822" y2="435.0" stroke="#8a8985" stroke-width="3" marker-end="url(#deploy-arrow)"/>
+<text x="830" y="443.0" font-size="21" fill="#0b0b0b" text-anchor="start" >28× faster on e-mail</text>
+<text x="650.0" y="546" font-size="20" fill="#8a8985" text-anchor="middle" >ES2026 Uint8Array.fromBase64 everywhere; dashed: pull request under review</text>
+</svg>

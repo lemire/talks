@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dg" data-dg="bits" viewBox="0 0 1520 640" font-family="Helvetica, Arial, sans-serif">
+<style>
+.bespoke-marp-active .a { animation: dgIn .55s ease-out both; }
+.bespoke-marp-active .pop { animation: dgPop .45s cubic-bezier(.3,1.6,.6,1) both; transform-box: fill-box; transform-origin: center; }
+.bespoke-marp-active .mv { animation: dgMove 1.5s ease-in-out both; }
+.bespoke-marp-active .out { animation: dgOut .5s ease-in both; }
+@keyframes dgIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes dgPop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: none; } }
+@keyframes dgMove { 0% { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 0px)); } 25%, 55% { opacity: 1; transform: translate(var(--dx, 0px), var(--dy, 0px)); } 100% { opacity: 1; transform: none; } }
+@keyframes dgOut { from { opacity: 1; } to { opacity: 0; } }
+</style>
+<defs><marker id="bits-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8985"/></marker></defs>
+<g class="a" style="animation-delay:0.20s;">
+<text x="20" y="74" font-size="26" fill="#0b0b0b" text-anchor="start" font-weight="bold" >3 bytes</text>
+<rect x="172" y="40" width="380" height="56" rx="10" fill="#f3f3f1" stroke="#eb6834" stroke-width="3" />
+<text x="362.0" y="78" font-size="26" fill="#eb6834" text-anchor="middle" font-weight="bold" >'H'  =  72</text>
+<rect x="556" y="40" width="380" height="56" rx="10" fill="#f3f3f1" stroke="#eda100" stroke-width="3" />
+<text x="746.0" y="78" font-size="26" fill="#eb6834" text-anchor="middle" font-weight="bold" >'i'  =  105</text>
+<rect x="940" y="40" width="380" height="56" rx="10" fill="#f3f3f1" stroke="#e87ba4" stroke-width="3" />
+<text x="1130.0" y="78" font-size="26" fill="#eb6834" text-anchor="middle" font-weight="bold" >'!'  =  33</text>
+</g>
+<g class="a" style="animation-delay:1.00s;">
+<text x="20" y="172" font-size="26" fill="#0b0b0b" text-anchor="start" font-weight="bold" >24 bits</text>
+</g>
+<g class="a" style="animation-delay:1.00s;">
+<rect x="172" y="140" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="194.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="220" y="140" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="242.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="268" y="140" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="290.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="316" y="140" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="338.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="364" y="140" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="386.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="412" y="140" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="434.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="460" y="140" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="482.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="508" y="140" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="530.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+</g>
+<g class="a" style="animation-delay:1.30s;">
+<rect x="556" y="140" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="578.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="604" y="140" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="626.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="652" y="140" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="674.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="700" y="140" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="722.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="748" y="140" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="770.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="796" y="140" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="818.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="844" y="140" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="866.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="892" y="140" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="914.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+</g>
+<g class="a" style="animation-delay:1.60s;">
+<rect x="940" y="140" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="962.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="988" y="140" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1010.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="1036" y="140" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1058.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="1084" y="140" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1106.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="1132" y="140" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1154.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="1180" y="140" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1202.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="1228" y="140" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1250.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="1276" y="140" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1298.0" y="173.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+</g>
+<g class="a" style="animation-delay:2.40s;">
+<text x="20" y="292" font-size="26" fill="#0b0b0b" text-anchor="start" font-weight="bold" >4 × 6 bits</text>
+</g>
+<g class="a" style="animation-delay:2.40s;">
+<rect x="172" y="260" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="194.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="220" y="260" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="242.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="268" y="260" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="290.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="316" y="260" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="338.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="364" y="260" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="386.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="412" y="260" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="434.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<path d="M172,322 v10 h284 v-10" stroke="#2a78d6" stroke-width="3" fill="none"/>
+<text x="314.0" y="364" font-size="28" fill="#2a78d6" text-anchor="middle" font-weight="bold" >18</text>
+</g>
+<g class="a" style="animation-delay:2.75s;">
+<rect x="460" y="260" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="482.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="508" y="260" width="44" height="50" rx="6" fill="#eb6834" stroke="white" stroke-width="1.5" />
+<text x="530.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="556" y="260" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="578.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="604" y="260" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="626.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="652" y="260" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="674.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="700" y="260" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="722.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<path d="M460,322 v10 h284 v-10" stroke="#2a78d6" stroke-width="3" fill="none"/>
+<text x="602.0" y="364" font-size="28" fill="#2a78d6" text-anchor="middle" font-weight="bold" >6</text>
+<line x1="458.0" y1="252" x2="458.0" y2="318" stroke="#0b0b0b" stroke-width="3" stroke-dasharray="5,4"/>
+</g>
+<g class="a" style="animation-delay:3.10s;">
+<rect x="748" y="260" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="770.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="796" y="260" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="818.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="844" y="260" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="866.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="892" y="260" width="44" height="50" rx="6" fill="#eda100" stroke="white" stroke-width="1.5" />
+<text x="914.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="940" y="260" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="962.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="988" y="260" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1010.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<path d="M748,322 v10 h284 v-10" stroke="#2a78d6" stroke-width="3" fill="none"/>
+<text x="890.0" y="364" font-size="28" fill="#2a78d6" text-anchor="middle" font-weight="bold" >36</text>
+<line x1="746.0" y1="252" x2="746.0" y2="318" stroke="#0b0b0b" stroke-width="3" stroke-dasharray="5,4"/>
+</g>
+<g class="a" style="animation-delay:3.45s;">
+<rect x="1036" y="260" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1058.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<rect x="1084" y="260" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1106.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="1132" y="260" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1154.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="1180" y="260" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1202.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="1228" y="260" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1250.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >0</text>
+<rect x="1276" y="260" width="44" height="50" rx="6" fill="#e87ba4" stroke="white" stroke-width="1.5" />
+<text x="1298.0" y="293.64" font-size="24" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >1</text>
+<path d="M1036,322 v10 h284 v-10" stroke="#2a78d6" stroke-width="3" fill="none"/>
+<text x="1178.0" y="364" font-size="28" fill="#2a78d6" text-anchor="middle" font-weight="bold" >33</text>
+<line x1="1034.0" y1="252" x2="1034.0" y2="318" stroke="#0b0b0b" stroke-width="3" stroke-dasharray="5,4"/>
+</g>
+<g class="a" style="animation-delay:4.00s;">
+<text x="20" y="460" font-size="26" fill="#0b0b0b" text-anchor="start" font-weight="bold" >4 characters</text>
+</g>
+<g class="pop" style="animation-delay:4.00s;">
+<rect x="172" y="420" width="284" height="64" rx="6" fill="#2a78d6" stroke="white" stroke-width="1.5" />
+<text x="314.0" y="466.4" font-size="40" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >S</text>
+</g>
+<g class="pop" style="animation-delay:4.30s;">
+<rect x="460" y="420" width="284" height="64" rx="6" fill="#2a78d6" stroke="white" stroke-width="1.5" />
+<text x="602.0" y="466.4" font-size="40" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >G</text>
+</g>
+<g class="pop" style="animation-delay:4.60s;">
+<rect x="748" y="420" width="284" height="64" rx="6" fill="#2a78d6" stroke="white" stroke-width="1.5" />
+<text x="890.0" y="466.4" font-size="40" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >k</text>
+</g>
+<g class="pop" style="animation-delay:4.90s;">
+<rect x="1036" y="420" width="284" height="64" rx="6" fill="#2a78d6" stroke="white" stroke-width="1.5" />
+<text x="1178.0" y="466.4" font-size="40" fill="white" text-anchor="middle" font-weight="bold" font-family="Menlo, Consolas, monospace" >h</text>
+</g>
+<g class="a" style="animation-delay:5.40s;">
+<text x="1344" y="464" font-size="34" fill="#2a78d6" text-anchor="start" font-weight="bold" font-family="Menlo, Consolas, monospace" >"SGkh"</text>
+<text x="172" y="560" font-size="24" fill="#0b0b0b" text-anchor="start" font-family="Menlo, Consolas, monospace" >alphabet:  A–Z = 0–25,  a–z = 26–51,  0–9 = 52–61,  + = 62,  / = 63</text>
+<text x="172" y="600" font-size="24" fill="#8a8985" text-anchor="start" >every 3 bytes become 4 printable characters: +33%</text>
+</g>
+</svg>

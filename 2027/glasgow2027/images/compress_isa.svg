@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="dg" data-dg="isa" viewBox="0 0 1400 600" font-family="Helvetica, Arial, sans-serif">
+<style>
+.bespoke-marp-active .a { animation: dgIn .55s ease-out both; }
+.bespoke-marp-active .pop { animation: dgPop .45s cubic-bezier(.3,1.6,.6,1) both; transform-box: fill-box; transform-origin: center; }
+.bespoke-marp-active .mv { animation: dgMove 1.5s ease-in-out both; }
+.bespoke-marp-active .out { animation: dgOut .5s ease-in both; }
+@keyframes dgIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes dgPop { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: none; } }
+@keyframes dgMove { 0% { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 0px)); } 25%, 55% { opacity: 1; transform: translate(var(--dx, 0px), var(--dy, 0px)); } 100% { opacity: 1; transform: none; } }
+@keyframes dgOut { from { opacity: 1; } to { opacity: 0; } }
+</style>
+<defs><marker id="isa-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8985"/></marker></defs>
+<g class="a" style="animation-delay:0.30s;">
+<rect x="20" y="20" width="1360" height="104" rx="12" fill="#f3f3f1" stroke="#008300" stroke-width="3" />
+<text x="44" y="62" font-size="27" fill="#0b0b0b" text-anchor="start" font-weight="bold" >AVX-512 VBMI2</text>
+<text x="255" y="62" font-size="20" fill="#8a8985" text-anchor="start" >Intel Ice Lake+, AMD Zen 4+</text>
+<text x="44" y="102" font-size="23" fill="#2a78d6" text-anchor="start" font-family="Menlo, Consolas, monospace" >vpcompressb</text>
+</g>
+<g class="pop" style="animation-delay:0.60s;">
+<rect x="1130" y="46" width="230" height="52" rx="26" fill="#008300" />
+<text x="1245" y="80" font-size="22" fill="white" text-anchor="middle" font-weight="bold" >1 instruction</text>
+</g>
+<g class="a" style="animation-delay:1.10s;">
+<rect x="20" y="142" width="1360" height="104" rx="12" fill="#f3f3f1" stroke="#008300" stroke-width="3" />
+<text x="44" y="184" font-size="27" fill="#0b0b0b" text-anchor="start" font-weight="bold" >RISC-V vector</text>
+<text x="255" y="184" font-size="20" fill="#8a8985" text-anchor="start" >RVV 1.0</text>
+<text x="44" y="224" font-size="23" fill="#2a78d6" text-anchor="start" font-family="Menlo, Consolas, monospace" >vcompress.vm</text>
+</g>
+<g class="pop" style="animation-delay:1.40s;">
+<rect x="1130" y="168" width="230" height="52" rx="26" fill="#008300" />
+<text x="1245" y="202" font-size="22" fill="white" text-anchor="middle" font-weight="bold" >1 instruction</text>
+</g>
+<g class="a" style="animation-delay:1.90s;">
+<rect x="20" y="264" width="1360" height="104" rx="12" fill="#f3f3f1" stroke="#eb6834" stroke-width="3" />
+<text x="44" y="306" font-size="27" fill="#0b0b0b" text-anchor="start" font-weight="bold" >ARM NEON, x64 SSSE3/AVX2, LoongArch</text>
+<text x="44" y="346" font-size="23" fill="#2a78d6" text-anchor="start" font-family="Menlo, Consolas, monospace" >256-entry shuffle table, 8 bytes at a time: tbl, pshufb, vshuf</text>
+</g>
+<g class="pop" style="animation-delay:2.20s;">
+<rect x="1130" y="290" width="230" height="52" rx="26" fill="#eb6834" />
+<text x="1245" y="324" font-size="22" fill="white" text-anchor="middle" font-weight="bold" >a few instructions</text>
+</g>
+<g class="a" style="animation-delay:2.70s;">
+<rect x="20" y="386" width="1360" height="104" rx="12" fill="#f3f3f1" stroke="#8a8985" stroke-width="3" />
+<text x="44" y="428" font-size="27" fill="#0b0b0b" text-anchor="start" font-weight="bold" >ARM SVE2</text>
+<text x="44" y="468" font-size="23" fill="#2a78d6" text-anchor="start" font-family="Menlo, Consolas, monospace" >COMPACT: 32/64-bit lanes only (bytes in SVE2.2)</text>
+</g>
+<g class="pop" style="animation-delay:3.00s;">
+<rect x="1130" y="412" width="230" height="52" rx="26" fill="#8a8985" />
+<text x="1245" y="446" font-size="22" fill="white" text-anchor="middle" font-weight="bold" >workaround</text>
+</g>
+<g class="a" style="animation-delay:3.80s;">
+<text x="20" y="548" font-size="26" fill="#0b0b0b" text-anchor="start" font-weight="bold" >The mask has one bit per character: 64 characters fit one 64-bit register.</text>
+</g>
+</svg>
