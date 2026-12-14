@@ -55,22 +55,11 @@ Arbitrary bytes contain control characters, quotes, `<`, `\0`, and invalid UTF-8
 
 ---
 
-# Enter base64
-
-* Pick **64 safe characters**: `A`–`Z`, `a`–`z`, `0`–`9`, `+`, `/`
-* 64 = 2⁶: each character carries **6 arbitrary bits**
-* 3 bytes (24 bits) → 4 characters: 33% larger, but safe anywhere
-
-You use it every day:
-
-* every e-mail attachment, `data:image/png;base64,iVBORw0K…` in web pages
-* login tokens (JWT), TLS certificates and SSH keys (PEM), binary blobs in JSON
-
----
-
 <!-- _class: fig -->
 
-# 3 bytes → 4 characters
+<style scoped>section.fig svg.dg { max-height: 500px; }</style>
+
+# Enter base64: 3 bytes → 4 characters
 
 <svg xmlns="http://www.w3.org/2000/svg" class="dg" data-dg="bits" viewBox="0 0 1520 640" font-family="Helvetica, Arial, sans-serif">
 <style>
@@ -245,6 +234,9 @@ You use it every day:
 <text x="172" y="600" font-size="24" fill="#8a8985" text-anchor="start" >every 3 bytes become 4 printable characters: +33%</text>
 </g>
 </svg>
+
+64 safe characters, 64 = 2⁶: each character carries **6 arbitrary bits**.
+E-mail attachments, `data:` URLs in web pages, login tokens (JWT), TLS certificates and SSH keys.
 
 ---
 
@@ -1063,6 +1055,16 @@ Up to **94 GB/s** on AMD Zen 5. On x64 servers, faster than a PCIe 5.0 SSD even 
 
 <!-- _class: fig -->
 
+# Against the fastest SIMD libraries (e-mail input)
+
+<img src="plots/competitors.svg">
+
+The others reject whitespace, so they need a removal pass: we give them **our own** SIMD one.
+
+---
+
+<!-- _class: fig -->
+
 # Shipped: every browser engine but one
 
 <img src="images/base64_deploy.svg">
@@ -1135,21 +1137,7 @@ Same algorithm, three kernels picked at runtime: Zen 5 gains **6×** going from 
 
 ---
 
-<!-- _class: fig -->
-
-# Against the fastest SIMD libraries (e-mail input)
-
-<img src="plots/competitors.svg">
-
-The others reject whitespace, so they need a removal pass: we give them **our own** SIMD one.
-
----
-
 # Where the time goes (76-column e-mail)
 
 * ARM NEON: whitespace costs **18%** of decoding time (the table-driven compaction)
 * AVX-512: compaction costs **6%**, since `vpcompressb` is nearly free
-* What remains on AVX-512 is the round trip through the stack buffer: the direct path is lost after the first `\n`
-* Intel 6548N: shuffles go to **port 5 only**, which is busy every cycle on clean input
-
-**On wide machines, data movement is the bottleneck, not the compaction.**
