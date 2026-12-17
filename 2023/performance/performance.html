@@ -118,8 +118,8 @@ GitHub: <a href="https://github.com/lemire/">https://github.com/lemire/</a></p>
 <h1 id="simulation">Simulation</h1>
 <pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-python">mu, sigma = <span class="hljs-number">10000</span>, <span class="hljs-number">5000</span>
 <span class="hljs-keyword">for</span> N <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">20</span>, <span class="hljs-number">2000</span>+<span class="hljs-number">1</span>):
-    s = [<span class="hljs-built_in">sum</span>(np.random.default_rng().normal(mu, sigma, N))/N <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">30</span>)]
-    <span class="hljs-built_in">print</span>(N,np.std(s))
+    s = [<span class="hljs-built_in">sum</span>(np.<span class="hljs-property">random</span>.<span class="hljs-title function_ invoke__">default_rng</span>().<span class="hljs-title function_ invoke__">normal</span>(mu, sigma, N))/N <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">30</span>)]
+    <span class="hljs-built_in">print</span>(N,np.<span class="hljs-title function_ invoke__">std</span>(s))
 </code></pre>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="19" lang="C">
@@ -180,8 +180,8 @@ GitHub: <a href="https://github.com/lemire/">https://github.com/lemire/</a></p>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="26" lang="C">
 <pre is="marp-pre" data-auto-scaling="downscale-only"><code class="language-Python"><span class="hljs-keyword">for</span> N <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">20</span>, <span class="hljs-number">2000</span>+<span class="hljs-number">1</span>):
-    s = [<span class="hljs-built_in">sum</span>(np.random.default_rng().lognormal(<span class="hljs-number">1</span>, <span class="hljs-number">4</span>, N))/N <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">30</span>)]
-    <span class="hljs-built_in">print</span>(N,np.std(s))
+    s = [<span class="hljs-built_in">sum</span>(np.<span class="hljs-property">random</span>.<span class="hljs-title function_ invoke__">default_rng</span>().<span class="hljs-title function_ invoke__">lognormal</span>(<span class="hljs-number">1</span>, <span class="hljs-number">4</span>, N))/N <span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">30</span>)]
+    <span class="hljs-built_in">print</span>(N,np.<span class="hljs-title function_ invoke__">std</span>(s))
 </code></pre>
 </section>
 </foreignObject></svg><svg data-marpit-svg="" viewBox="0 0 1280 720"><foreignObject width="1280" height="720"><section id="27" lang="C">
