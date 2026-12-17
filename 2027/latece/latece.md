@@ -384,23 +384,32 @@ Jensen Huang (Nvidia)
 
 ---
 
-# Terminal-Bench 4.0
+# Terminal-Bench 4
 
 - L'agent reçoit un **vrai terminal** dans un conteneur isolé.
 - Tâches : compiler, configurer, déboguer, migrer, entraîner... tout ce que le shell permet.
 - Réussite = des tests automatisés vérifient l'état final de la machine.
-- 66 tâches difficiles, jusqu'à 8 heures chacune (août 2026).
+- 66 tâches difficiles, jusqu'à 8 heures chacune (version 4.0, août 2026).
+- Version 4.1 (novembre 2026) : mêmes tâches, vérificateurs renforcés.
 
 **Des experts humains ont obtenu environ 50 % à Terminal-Bench 2.0.**
-**Il n'y a pas de référence humaine pour la version 4.0.**
+**Il n'y a pas de référence humaine pour la version 4.**
 
 ---
 
-<!-- _class: figure -->
+![bg contain](terminal_bench.png)
 
-# Terminal-Bench 4.0 : le meilleur modèle disponible
+---
 
-![](8Jn4M.png)
+# Artificial Analysis
+
+- Indice d’intelligence (v5.0.2, de 0 à 100) : neuf évaluations, quatre volets de poids égal.
+- **Programmation** (FrontierCode, Terminal-Bench 4.1), travail de bureau, sciences, connaissances générales.
+- Tous les modèles sont évalués par un tiers, avec le même protocole.
+
+---
+
+![bg contain](aa_index.png)
 
 ---
 
